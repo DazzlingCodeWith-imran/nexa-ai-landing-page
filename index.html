@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nexa AI – Automate workflows, analyze customer data, and manage operations using artificial intelligence." />
+  <title>Nexa AI – Intelligent Automation for Modern Businesses</title>
+
+  <!-- Bootstrap 5 -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- AOS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===================== NAVBAR ===================== -->
+<nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+      <div class="brand-icon"><i class="fa-solid fa-hexagon-nodes"></i></div>
+      <span class="brand-name">Nexa <span class="brand-accent">AI</span></span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="toggler-icon"></span>
+      <span class="toggler-icon"></span>
+      <span class="toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav mx-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+        <li class="nav-item"><a class="nav-link" href="#dashboard">Platform</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+        <li class="nav-item"><a class="nav-link" href="#testimonials">Reviews</a></li>
+        <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+      </ul>
+      <div class="d-flex align-items-center gap-3">
+        <a href="#" class="nav-link-ghost">Sign in</a>
+        <a href="#contact" class="btn btn-primary-gradient">Start Free Trial</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero-section" id="home">
+  <div class="hero-bg-grid"></div>
+  <div class="hero-glow hero-glow-1"></div>
+  <div class="hero-glow hero-glow-2"></div>
+  <div class="container position-relative">
+    <div class="row justify-content-center text-center">
+      <div class="col-lg-10 col-xl-9">
+        <div class="hero-badge" data-aos="fade-down" data-aos-duration="600">
+          <span class="badge-dot"></span>
+          <span>Trusted by 4,200+ businesses worldwide</span>
+        </div>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-duration="700" data-aos-delay="100">
+          The AI Platform That <br />
+          <span class="gradient-text">Runs Your Business</span> <br />
+          While You Scale It
+        </h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-duration="700" data-aos-delay="200">
+          Nexa AI automates your workflows, decodes customer behavior, and surfaces the insights
+          that turn good teams into exceptional ones — all from a single intelligent platform.
+        </p>
+        <div class="hero-cta-group" data-aos="fade-up" data-aos-duration="700" data-aos-delay="300">
+          <a href="#contact" class="btn btn-primary-gradient btn-lg">
+            Get Started Free <i class="fa-solid fa-arrow-right ms-2"></i>
+          </a>
+          <a href="#dashboard" class="btn btn-ghost-outline btn-lg">
+            <i class="fa-solid fa-play me-2"></i> See It in Action
+          </a>
+        </div>
+        <p class="hero-disclaimer" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+          No credit card required &nbsp;·&nbsp; 14-day free trial &nbsp;·&nbsp; Cancel anytime
+        </p>
+      </div>
+    </div>
+
+    <!-- Hero Dashboard Preview -->
+    <div class="hero-dashboard" data-aos="fade-up" data-aos-duration="900" data-aos-delay="500">
+      <div class="dashboard-chrome">
+        <div class="chrome-dots">
+          <span class="dot dot-red"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <span class="chrome-url">app.nexaai.com/dashboard</span>
+      </div>
+      <div class="dashboard-body">
+        <div class="row g-3 mb-3">
+          <div class="col-sm-3 col-6">
+            <div class="stat-mini">
+              <span class="stat-label">Revenue</span>
+              <span class="stat-value">$128,450</span>
+              <span class="stat-change positive"><i class="fa-solid fa-arrow-trend-up"></i> +18.4%</span>
+            </div>
+          </div>
+          <div class="col-sm-3 col-6">
+            <div class="stat-mini">
+              <span class="stat-label">Active Users</span>
+              <span class="stat-value">24,912</span>
+              <span class="stat-change positive"><i class="fa-solid fa-arrow-trend-up"></i> +9.2%</span>
+            </div>
+          </div>
+          <div class="col-sm-3 col-6">
+            <div class="stat-mini">
+              <span class="stat-label">Tasks Automated</span>
+              <span class="stat-value">1.4M</span>
+              <span class="stat-change positive"><i class="fa-solid fa-arrow-trend-up"></i> +34.7%</span>
+            </div>
+          </div>
+          <div class="col-sm-3 col-6">
+            <div class="stat-mini">
+              <span class="stat-label">Hours Saved</span>
+              <span class="stat-value">9,280</span>
+              <span class="stat-change positive"><i class="fa-solid fa-arrow-trend-up"></i> +22.1%</span>
+            </div>
+          </div>
+        </div>
+        <div class="row g-3">
+          <div class="col-md-7">
+            <div class="dash-card">
+              <div class="dash-card-header">
+                <span>Workflow Automation</span>
+                <span class="badge-live">Live</span>
+              </div>
+              <div class="chart-bars">
+                <div class="bar-wrap" style="--h:55%"><div class="bar"></div><span>Mon</span></div>
+                <div class="bar-wrap" style="--h:72%"><div class="bar"></div><span>Tue</span></div>
+                <div class="bar-wrap" style="--h:60%"><div class="bar"></div><span>Wed</span></div>
+                <div class="bar-wrap" style="--h:88%"><div class="bar"></div><span>Thu</span></div>
+                <div class="bar-wrap" style="--h:74%"><div class="bar"></div><span>Fri</span></div>
+                <div class="bar-wrap" style="--h:95%"><div class="bar bar-accent"></div><span>Sat</span></div>
+                <div class="bar-wrap" style="--h:80%"><div class="bar"></div><span>Sun</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-5">
+            <div class="dash-card">
+              <div class="dash-card-header"><span>AI Insights</span></div>
+              <div class="insight-list">
+                <div class="insight-item">
+                  <div class="insight-icon purple"><i class="fa-solid fa-bolt"></i></div>
+                  <div>
+                    <p class="insight-text">Churn risk detected for 3 enterprise accounts</p>
+                    <span class="insight-time">2 min ago</span>
+                  </div>
+                </div>
+                <div class="insight-item">
+                  <div class="insight-icon blue"><i class="fa-solid fa-chart-line"></i></div>
+                  <div>
+                    <p class="insight-text">Revenue forecast updated — projected +12% this quarter</p>
+                    <span class="insight-time">18 min ago</span>
+                  </div>
+                </div>
+                <div class="insight-item">
+                  <div class="insight-icon green"><i class="fa-solid fa-check-circle"></i></div>
+                  <div>
+                    <p class="insight-text">890 support tickets auto-resolved today</p>
+                    <span class="insight-time">1 hr ago</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TRUSTED COMPANIES ===================== -->
+<section class="trusted-section" id="trusted">
+  <div class="container">
+    <p class="trusted-label" data-aos="fade-up">Trusted by teams at world-class companies</p>
+    <div class="logos-track" data-aos="fade-up" data-aos-delay="100">
+      <div class="logos-inner">
+        <span class="logo-item"><i class="fa-brands fa-stripe"></i> <strong>Stripe</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-shopify"></i> <strong>Shopify</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-slack"></i> <strong>Slack</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-atlassian"></i> <strong>Atlassian</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-salesforce"></i> <strong>Salesforce</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-hubspot"></i> <strong>HubSpot</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-intercom"></i> <strong>Intercom</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-stripe"></i> <strong>Stripe</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-shopify"></i> <strong>Shopify</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-slack"></i> <strong>Slack</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-atlassian"></i> <strong>Atlassian</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-salesforce"></i> <strong>Salesforce</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-hubspot"></i> <strong>HubSpot</strong></span>
+        <span class="logo-item"><i class="fa-brands fa-intercom"></i> <strong>Intercom</strong></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FEATURES ===================== -->
+<section class="section-dark" id="features">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">AI Services</span>
+      <h2 class="section-title">Everything Your Business Needs <br />to Move Faster</h2>
+      <p class="section-subtitle">Six intelligent modules, one unified platform. Replace five disjointed tools with a single AI layer that connects your entire operation.</p>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="feature-card">
+          <div class="feature-icon-wrap purple">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h4>Workflow Automation</h4>
+          <p>Build end-to-end automation pipelines without writing a single line of code. Connect your CRM, support desk, billing, and communication tools in minutes.</p>
+          <a href="#" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="feature-card">
+          <div class="feature-icon-wrap blue">
+            <i class="fa-solid fa-chart-pie"></i>
+          </div>
+          <h4>Customer Intelligence</h4>
+          <p>Understand every customer at scale. Nexa AI segments users, predicts churn, identifies upsell moments, and delivers insight directly to the teams who act on it.</p>
+          <a href="#" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="feature-card">
+          <div class="feature-icon-wrap teal">
+            <i class="fa-solid fa-comments"></i>
+          </div>
+          <h4>AI Support Agent</h4>
+          <p>Deploy a support agent that resolves up to 80% of tickets automatically. Trained on your documentation, it escalates only when a human is genuinely needed.</p>
+          <a href="#" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="feature-card">
+          <div class="feature-icon-wrap orange">
+            <i class="fa-solid fa-magnifying-glass-chart"></i>
+          </div>
+          <h4>Predictive Analytics</h4>
+          <p>Stop reacting to data and start acting on predictions. Nexa's forecasting engine surfaces revenue trends, conversion patterns, and growth opportunities weeks ahead.</p>
+          <a href="#" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="feature-card">
+          <div class="feature-icon-wrap pink">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h4>Compliance & Risk AI</h4>
+          <p>Automatically monitor transactions, flag anomalies, and generate audit-ready compliance reports. Built for SOC 2, GDPR, and HIPAA from day one.</p>
+          <a href="#" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="240">
+        <div class="feature-card">
+          <div class="feature-icon-wrap yellow">
+            <i class="fa-solid fa-plug-circle-bolt"></i>
+          </div>
+          <h4>Native Integrations</h4>
+          <p>Connect to over 200 business tools on day one. Salesforce, HubSpot, Jira, Zendesk, Stripe, Slack — plug Nexa into your existing stack and see value immediately.</p>
+          <a href="#" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DASHBOARD PREVIEW ===================== -->
+<section class="section-darker" id="dashboard">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5" data-aos="fade-right">
+        <span class="section-tag">The Platform</span>
+        <h2 class="section-title mt-2">One Command Center for Your Entire Operation</h2>
+        <p class="section-subtitle" style="font-size:1rem;">Your team shouldn't need six different tabs to understand what's happening. Nexa AI brings every signal — sales, support, product, and finance — into a single, beautifully orchestrated workspace.</p>
+        <ul class="feature-checklist mt-4">
+          <li><i class="fa-solid fa-check"></i> Real-time dashboards with AI-generated summaries</li>
+          <li><i class="fa-solid fa-check"></i> Drag-and-drop automation builder</li>
+          <li><i class="fa-solid fa-check"></i> Role-based access for teams of any size</li>
+          <li><i class="fa-solid fa-check"></i> SOC 2 Type II certified infrastructure</li>
+          <li><i class="fa-solid fa-check"></i> 99.99% uptime SLA with dedicated support</li>
+        </ul>
+        <div class="mt-4 d-flex gap-3 flex-wrap">
+          <a href="#pricing" class="btn btn-primary-gradient">See Pricing</a>
+          <a href="#contact" class="btn btn-ghost-outline">Talk to Sales</a>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+        <div class="platform-preview">
+          <div class="pp-sidebar">
+            <div class="pp-logo"><i class="fa-solid fa-hexagon-nodes"></i></div>
+            <nav class="pp-nav">
+              <a class="pp-nav-item active"><i class="fa-solid fa-gauge-high"></i></a>
+              <a class="pp-nav-item"><i class="fa-solid fa-users"></i></a>
+              <a class="pp-nav-item"><i class="fa-solid fa-gears"></i></a>
+              <a class="pp-nav-item"><i class="fa-solid fa-chart-line"></i></a>
+              <a class="pp-nav-item"><i class="fa-solid fa-bell"></i></a>
+            </nav>
+          </div>
+          <div class="pp-main">
+            <div class="pp-header">
+              <span class="pp-greeting">Good morning, Sarah 👋</span>
+              <span class="pp-date">Wednesday, May 14</span>
+            </div>
+            <div class="row g-2 mb-3">
+              <div class="col-6">
+                <div class="pp-stat-card">
+                  <span class="pp-stat-label">MRR</span>
+                  <span class="pp-stat-val">$84,320</span>
+                  <span class="pp-stat-delta up">↑ 14.2%</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="pp-stat-card">
+                  <span class="pp-stat-label">NPS Score</span>
+                  <span class="pp-stat-val">72</span>
+                  <span class="pp-stat-delta up">↑ 4 pts</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="pp-stat-card">
+                  <span class="pp-stat-label">Churn Rate</span>
+                  <span class="pp-stat-val">1.8%</span>
+                  <span class="pp-stat-delta down">↓ 0.3%</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="pp-stat-card">
+                  <span class="pp-stat-label">Open Tickets</span>
+                  <span class="pp-stat-val">47</span>
+                  <span class="pp-stat-delta up">↓ 18 today</span>
+                </div>
+              </div>
+            </div>
+            <div class="pp-ai-box">
+              <div class="pp-ai-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <div>
+                <p class="pp-ai-title">AI Recommendation</p>
+                <p class="pp-ai-body">3 enterprise accounts show early churn signals. Recommend scheduling a success call this week — historical recovery rate is 74%.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STATISTICS ===================== -->
+<section class="stats-section" id="stats">
+  <div class="container">
+    <div class="row g-4 text-center">
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="0">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="4200">0</h3>
+          <span class="stat-suffix">+</span>
+          <p class="stat-desc">Businesses powered</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="80">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="98">0</h3>
+          <span class="stat-suffix">%</span>
+          <p class="stat-desc">Customer satisfaction rate</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="160">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="14">0</h3>
+          <span class="stat-suffix">M+</span>
+          <p class="stat-desc">Tasks automated monthly</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="240">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="3">0</h3>
+          <span class="stat-suffix">x</span>
+          <p class="stat-desc">Faster team productivity</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section class="section-dark" id="pricing">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">Pricing</span>
+      <h2 class="section-title">Simple Pricing, Serious Value</h2>
+      <p class="section-subtitle">Start free, scale on your terms. Every plan includes unlimited AI queries, native integrations, and 24/7 support.</p>
+    </div>
+
+    <div class="pricing-toggle-wrap text-center mb-5" data-aos="fade-up" data-aos-delay="100">
+      <span>Monthly</span>
+      <div class="pricing-toggle" id="pricingToggle">
+        <div class="toggle-thumb"></div>
+      </div>
+      <span>Annual <span class="badge-save">Save 30%</span></span>
+    </div>
+
+    <div class="row g-4 justify-content-center">
+      <!-- Starter -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="pricing-card">
+          <div class="pricing-label">Starter</div>
+          <div class="pricing-price">
+            <span class="currency">$</span>
+            <span class="amount monthly-price">49</span>
+            <span class="period">/mo</span>
+          </div>
+          <p class="pricing-desc">For solo founders and early-stage startups testing AI automation.</p>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> 3 automation workflows</li>
+            <li><i class="fa-solid fa-check"></i> Up to 2,000 contacts</li>
+            <li><i class="fa-solid fa-check"></i> AI support agent (basic)</li>
+            <li><i class="fa-solid fa-check"></i> 15 native integrations</li>
+            <li><i class="fa-solid fa-check"></i> Email support</li>
+            <li class="inactive"><i class="fa-solid fa-xmark"></i> Predictive analytics</li>
+            <li class="inactive"><i class="fa-solid fa-xmark"></i> Compliance AI</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-light w-100 mt-auto">Get Started</a>
+        </div>
+      </div>
+      <!-- Pro (Featured) -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="pricing-card pricing-featured">
+          <div class="pricing-popular-badge">Most Popular</div>
+          <div class="pricing-label">Pro</div>
+          <div class="pricing-price">
+            <span class="currency">$</span>
+            <span class="amount monthly-price">149</span>
+            <span class="period">/mo</span>
+          </div>
+          <p class="pricing-desc">For growing teams that need the full power of AI-driven operations.</p>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> Unlimited automations</li>
+            <li><i class="fa-solid fa-check"></i> Up to 25,000 contacts</li>
+            <li><i class="fa-solid fa-check"></i> AI support agent (advanced)</li>
+            <li><i class="fa-solid fa-check"></i> 100+ native integrations</li>
+            <li><i class="fa-solid fa-check"></i> Predictive analytics</li>
+            <li><i class="fa-solid fa-check"></i> Priority email & chat support</li>
+            <li class="inactive"><i class="fa-solid fa-xmark"></i> Compliance AI</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary-gradient w-100 mt-auto">Start Free Trial</a>
+        </div>
+      </div>
+      <!-- Enterprise -->
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="pricing-card">
+          <div class="pricing-label">Enterprise</div>
+          <div class="pricing-price">
+            <span class="currency">$</span>
+            <span class="amount monthly-price">499</span>
+            <span class="period">/mo</span>
+          </div>
+          <p class="pricing-desc">For organizations that need enterprise-grade AI with full compliance and custom SLAs.</p>
+          <ul class="pricing-features">
+            <li><i class="fa-solid fa-check"></i> Everything in Pro</li>
+            <li><i class="fa-solid fa-check"></i> Unlimited contacts</li>
+            <li><i class="fa-solid fa-check"></i> Compliance & Risk AI</li>
+            <li><i class="fa-solid fa-check"></i> Custom integrations</li>
+            <li><i class="fa-solid fa-check"></i> Dedicated success manager</li>
+            <li><i class="fa-solid fa-check"></i> SSO & SAML authentication</li>
+            <li><i class="fa-solid fa-check"></i> 99.99% uptime SLA</li>
+          </ul>
+          <a href="#contact" class="btn btn-outline-light w-100 mt-auto">Talk to Sales</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section-darker" id="testimonials">
+  <div class="container">
+    <div class="section-header text-center" data-aos="fade-up">
+      <span class="section-tag">Customer Reviews</span>
+      <h2 class="section-title">What Teams Are Saying</h2>
+      <p class="section-subtitle">Don't take our word for it. Here's what operators, founders, and executives say after deploying Nexa AI.</p>
+    </div>
+    <div class="row g-4 mt-2">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"We replaced three separate SaaS tools with Nexa AI and cut our ops overhead by 40% in the first month. The automation builder is genuinely impressive — we deployed 12 workflows in a weekend."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #8b5cf6, #6366f1)">MR</div>
+            <div>
+              <strong>Marcus Reid</strong>
+              <span>VP of Operations, Clearpath Logistics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="testimonial-card testimonial-featured">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"Our AI support agent resolves 78% of tickets without human involvement. Our support team went from drowning to strategic — they focus on complex accounts while Nexa handles everything else."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #06b6d4, #3b82f6)">AK</div>
+            <div>
+              <strong>Aisha Kamara</strong>
+              <span>Head of Customer Success, Luminary SaaS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"The predictive analytics identified an upsell segment we'd been ignoring for 18 months. We ran one campaign against that segment and added $210K in ARR. The ROI on Nexa is not close."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #10b981, #059669)">JP</div>
+            <div>
+              <strong>Jordan Park</strong>
+              <span>CEO, Vantage Revenue Group</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"We manage compliance for 14 portfolio companies. Nexa's Compliance AI alone would justify the Enterprise tier — it surfaces issues before they become incidents, and the audit reports save us days of manual work."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #f59e0b, #ef4444)">SW</div>
+            <div>
+              <strong>Sandra Wolfe</strong>
+              <span>Managing Director, Crestwood Ventures</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"I've evaluated six AI operations platforms over the past year. Nexa is the only one where every feature actually does what the demo shows. The onboarding was remarkably smooth for a tool this powerful."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #ec4899, #8b5cf6)">DL</div>
+            <div>
+              <strong>David Lim</strong>
+              <span>CTO, Beacon Digital Agency</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="240">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text">"We're a 12-person team doing the operational work of a 40-person team. Nexa automation handles the repeatable 70% — our people handle the creative 30%. That's exactly how it should be."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background: linear-gradient(135deg, #3b82f6, #06b6d4)">RN</div>
+            <div>
+              <strong>Rachel Nguyen</strong>
+              <span>Founder, NorthStar Media Co.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section-dark" id="faq">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="section-header text-center" data-aos="fade-up">
+          <span class="section-tag">FAQ</span>
+          <h2 class="section-title">Questions We Get a Lot</h2>
+          <p class="section-subtitle">Still unsure? We've compiled the most common questions from teams evaluating Nexa AI.</p>
+        </div>
+        <div class="accordion faq-accordion mt-4" id="faqAccordion" data-aos="fade-up" data-aos-delay="100">
+
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                How long does it take to get started with Nexa AI?
+              </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Most teams are live within a day. Our onboarding flow connects your existing tools via our native integrations, imports your historical data, and walks you through building your first automation — all in under 30 minutes. Enterprise customers get a dedicated onboarding specialist.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                Does Nexa AI work with our existing tech stack?
+              </button>
+            </h2>
+            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Yes. Nexa connects natively to 200+ tools including Salesforce, HubSpot, Jira, Zendesk, Stripe, Slack, Intercom, Notion, and most major cloud databases. For custom systems, our REST API and webhooks make integration straightforward for any technical team.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                How does Nexa AI handle data privacy and security?
+              </button>
+            </h2>
+            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Security is core to our infrastructure. Nexa is SOC 2 Type II certified, GDPR compliant, and HIPAA-ready for healthcare customers. All data is encrypted at rest and in transit. We never use your customer data to train shared models — your data stays yours, always.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                What happens if I need functionality beyond my plan?
+              </button>
+            </h2>
+            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                You can upgrade at any time from your account dashboard — upgrades take effect immediately and are prorated to your billing cycle. If your needs fall between standard plans, our sales team can structure a custom arrangement that fits your exact usage and budget.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                Is the AI support agent really that effective?
+              </button>
+            </h2>
+            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Across our customer base, AI agents resolve an average of 74% of inbound tickets without human intervention, typically within 90 seconds. The agent is trained on your documentation, product knowledge, and historical resolved tickets — improving continuously. Teams consistently report measurable improvement within the first two weeks.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item faq-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6">
+                Can I cancel my subscription at any time?
+              </button>
+            </h2>
+            <div id="faq6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+              <div class="accordion-body faq-body">
+                Absolutely. Monthly plans can be cancelled anytime with no fees. Annual plans can be cancelled within 30 days for a full refund. We're confident you won't want to leave — but we'd never hold you hostage. Your data is exportable in full at any time.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section-darker" id="contact">
+  <div class="container">
+    <div class="row g-5 align-items-center">
+      <div class="col-lg-5" data-aos="fade-right">
+        <span class="section-tag">Get in Touch</span>
+        <h2 class="section-title mt-2">Ready to See What AI Can Do for Your Business?</h2>
+        <p class="section-subtitle" style="font-size:1rem;">Talk to a Nexa AI specialist. We'll understand your stack, show you what's automatable, and give you a realistic projection of time and cost saved.</p>
+        <div class="contact-info-items mt-4">
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <strong>Email us</strong>
+              <span>hello@nexaai.com</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <strong>Call sales</strong>
+              <span>+1 (888) 639-2100</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <strong>Response time</strong>
+              <span>Under 4 hours, business days</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left" data-aos-delay="100">
+        <div class="contact-form-card">
+          <h4 class="mb-4">Book a Free Demo</h4>
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <label class="form-label-custom">First Name</label>
+                <input type="text" class="form-control form-control-dark" placeholder="Alex" required />
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label-custom">Last Name</label>
+                <input type="text" class="form-control form-control-dark" placeholder="Johnson" required />
+              </div>
+              <div class="col-12">
+                <label class="form-label-custom">Work Email</label>
+                <input type="email" class="form-control form-control-dark" placeholder="alex@company.com" required />
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label-custom">Company</label>
+                <input type="text" class="form-control form-control-dark" placeholder="Acme Corp" />
+              </div>
+              <div class="col-sm-6">
+                <label class="form-label-custom">Team Size</label>
+                <select class="form-control form-control-dark">
+                  <option>1–10 people</option>
+                  <option>11–50 people</option>
+                  <option>51–200 people</option>
+                  <option>200+ people</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label-custom">What are you looking to automate?</label>
+                <textarea class="form-control form-control-dark" rows="3" placeholder="Describe your biggest operational pain point..."></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-primary-gradient w-100 btn-lg">
+                  Book My Free Demo <i class="fa-solid fa-arrow-right ms-2"></i>
+                </button>
+                <p class="form-disclaimer">By submitting, you agree to our <a href="#">Privacy Policy</a>. No spam — ever.</p>
+              </div>
+            </div>
+          </form>
+          <div id="formSuccess" class="form-success-msg" style="display:none;">
+            <i class="fa-solid fa-circle-check"></i>
+            <p>Thank you! We'll be in touch within a few hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== NEWSLETTER ===================== -->
+<section class="newsletter-section">
+  <div class="container">
+    <div class="newsletter-card" data-aos="fade-up">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h3 class="newsletter-title">The AI Operations Brief</h3>
+          <p class="newsletter-desc">Weekly insights on AI automation, operational efficiency, and emerging workflows — curated for operators who move fast. No fluff.</p>
+        </div>
+        <div class="col-lg-6">
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="input-group">
+              <input type="email" class="form-control form-control-dark" placeholder="your@company.com" required />
+              <button class="btn btn-primary-gradient" type="submit">Subscribe</button>
+            </div>
+            <p class="newsletter-disclaimer">Join 12,400+ subscribers. Unsubscribe anytime.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="row g-5 mb-5">
+      <div class="col-lg-4">
+        <a class="navbar-brand d-flex align-items-center gap-2 mb-3" href="#">
+          <div class="brand-icon"><i class="fa-solid fa-hexagon-nodes"></i></div>
+          <span class="brand-name">Nexa <span class="brand-accent">AI</span></span>
+        </a>
+        <p class="footer-desc">Intelligent automation for modern businesses. Automate workflows, understand customers, and scale operations without scaling headcount.</p>
+        <div class="social-links mt-3">
+          <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-col-title">Product</h6>
+        <ul class="footer-links">
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Changelog</a></li>
+          <li><a href="#">Roadmap</a></li>
+          <li><a href="#">Status</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-col-title">Company</h6>
+        <ul class="footer-links">
+          <li><a href="#">About</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Partners</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-col-title">Resources</h6>
+        <ul class="footer-links">
+          <li><a href="#">Documentation</a></li>
+          <li><a href="#">API Reference</a></li>
+          <li><a href="#">Community</a></li>
+          <li><a href="#">Case Studies</a></li>
+          <li><a href="#">Webinars</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-md-3 col-lg-2">
+        <h6 class="footer-col-title">Legal</h6>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+          <li><a href="#">Security</a></li>
+          <li><a href="#">GDPR</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Nexa AI, Inc. All rights reserved.</p>
+      <p>Made with precision in San Francisco, CA</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Toast Notification -->
+<div id="toast" class="toast-notify" style="display:none;">
+  <i class="fa-solid fa-circle-check"></i> <span id="toastMsg">Success!</span>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<!-- Custom JS -->
+<script src="js/main.js"></script>
+</body>
+</html>
